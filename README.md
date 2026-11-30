@@ -36,14 +36,15 @@
 
 ## Dashboard :
 
-The Power BI dashboard provides an interactive view of:
+![Customer Trend Dashboard](CustomerTrend.png)
+
+This Power BI dashboard provides an interactive view of:
 
 * Customer purchasing behavior
 * Sales and purchase trends
 * Product category performance
 * Customer demographics
-* Payment methods
-* Subscription and discount patterns
+* Subscription patterns
 * Key performance indicators (KPIs)
 
 ## Key Results :

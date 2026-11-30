@@ -8,7 +8,7 @@
 
   **2.** Perform data cleaning, exploratory data analysis, SQL analysis, and visualization to generate actionable insights.
 
-  **3.** Build an interactive [Power BI dashboard](#dashboard) to present key findings and KPIs.
+  **3.** Build an interactive Power BI dashboard to present key findings and KPIs.
 
 * **Purpose of customer analytics:** Understand customer behavior, purchasing patterns, and product preferences to support data-driven business decisions.
 
